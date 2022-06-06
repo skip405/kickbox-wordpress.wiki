@@ -26,7 +26,7 @@ Action `skip405_kickbox_after_email_verification` fires after a verification fro
 
 | Name | Type | Description |
 | --- | --- | --- |
-| `$email` | `string` | Email address to verify |
+| `$email` | `string` | Email address that has been verified |
 | `$verification` | `array` | Verification result |
 
 **Details**:
