@@ -4,7 +4,7 @@ Unsuccessful requests return an associative array with `success` being `false` a
 
 E.g. a timeout error
 
-```php
+```
 Array
 (
     [success] => 
@@ -30,7 +30,7 @@ Successful requests return an associative array with `success` being `true` and 
 
 ### Successful email verification response
 
-```php
+```
 Array
 (
     [success] => 1
@@ -60,7 +60,7 @@ Array
 
 ### Successful batch verification response
 
-```php
+```
 Array
 (
     [success] => 1
@@ -80,7 +80,7 @@ Array
 
 ### Successful batch verification status response
 
-```php
+```
 Array
 (
     [success] => 1
