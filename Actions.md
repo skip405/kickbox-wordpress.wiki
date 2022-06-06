@@ -35,7 +35,7 @@ Action `skip405_kickbox_after_email_verification` fires after a verification fro
 
 **Example**:
 
-```
+```php
 add_action( 'skip405_kickbox_after_email_verification', 'my_func', 10, 2 );
 
 function my_func( $email, $verification ) {
