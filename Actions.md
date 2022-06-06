@@ -31,7 +31,9 @@ Action `skip405_kickbox_after_email_verification` fires after a verification fro
 
 **Details**:
 
-`$verification` is an array with `success` and `data` keys. `success` is a `bool`, `data` is an instance of `WP_Error` when the verification call is unsuccessful and an `array` with `code`, `body` and `headers` keys. `body` contains the response from Kickbox.
+`$verification` is an array with `success` and `data` keys.
+
+`success` is a `bool`, `data` is an instance of `WP_Error` when the verification call is unsuccessful and an `array` with `code`, `body` and `headers` keys when the verification call is successful. `body` will contain the response from Kickbox.
 
 **Example**:
 
