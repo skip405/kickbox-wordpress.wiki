@@ -10,7 +10,7 @@ Action `skip405_kickbox_before_email_verification` fires before a verification r
 
 **Example**:
 
-```php
+```PHP
 add_action( 'skip405_kickbox_before_email_verification', 'my_func' );
 
 function my_func( $email ) {
